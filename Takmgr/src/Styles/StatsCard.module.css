@@ -1,0 +1,17 @@
+.card {
+  width: 200px;
+  padding: 22px;
+  border-radius: 16px;
+}
+
+.purple {
+  background: linear-gradient(135deg, #5b21b6, #7c3aed);
+}
+
+.orange {
+  background: linear-gradient(135deg, #c2410c, #f97316);
+}
+
+.green {
+  background: linear-gradient(135deg, #065f46, #22c55e);
+}

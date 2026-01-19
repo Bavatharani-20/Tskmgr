@@ -1,0 +1,40 @@
+.sidebar {
+  width: 260px;
+  padding: 25px;
+  background: linear-gradient(180deg, #12082f, #09031a);
+  color: white;
+}
+
+.logo {
+  margin-bottom: 30px;
+}
+
+.dashboard {
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.menu {
+  list-style: none;
+  margin-left: 10px;
+}
+
+.menu li {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  opacity: 0.85;
+}
+
+.createBtn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #f97316, #fb923c);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

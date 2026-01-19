@@ -1,0 +1,12 @@
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.status {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #38bdf8;
+}
